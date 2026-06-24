@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Darshil Chitranshi</h1>
 
 <h3 align="center">
-BTech IT Graduate | GATE 2026 CS Qualified | Aspiring Frontend Developer
+BTech IT Graduate | Aspiring Frontend Developer | GATE 2026 CS Qualified
 </h3>
 
 <img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/54/e3/7d/54e37d8074ebcde1d96c77d7b2a7f310.gif">
@@ -10,7 +10,7 @@ BTech IT Graduate | GATE 2026 CS Qualified | Aspiring Frontend Developer
 ### 👨‍💻 About Me
 
 - 🎓 BTech Graduate in Information Technology
-- 📊 GATE 2026 Qualified (Computer Science - 95.2 Percentile)
+- 📊 GATE 2026 Qualified (Computer Science)
 - 🌱 Currently learning **React** and building web applications with **JavaScript**
 - 🚀 Building **DhanTrax**, a personal finance tracker using HTML, CSS and JavaScript
 - 💡 Interested in Frontend Development, Web Technologies and Problem Solving
